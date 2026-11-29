@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ViaLume — experiência digital
 
-## Getting Started
+Site da **ViaLume Depilação e Clareamento** (Shopping Pirâmide, Tambaú, João Pessoa — PB), proposta desenvolvida pela **KODEX Technology**.
 
-First, run the development server:
+Conceito visual **"Light Touch"**: a luz que percorre a pele, revela texturas e orienta o movimento.
+
+## Páginas
+
+| Rota | Conteúdo |
+|------|----------|
+| `/` | Hero com escultura 3D, introdução, tratamentos, experiência, jornada, FAQ, localização e chamada final |
+| `/tratamentos/` | Seletor visual de tratamentos + página editorial de cada cuidado |
+| `/essencia/` | Narrativa institucional (sem inventar história, equipe ou credenciais) |
+| `/agendamento/` | Solicitação de agendamento que gera a mensagem para o WhatsApp |
+| `/contato/` | Endereço, rota no Google Maps, WhatsApp e mapa sob demanda |
+
+## Tecnologias
+
+Next.js 15 (App Router, export estático) · React 19 · TypeScript · Tailwind CSS 4 · GSAP + ScrollTrigger + SplitText · Three.js · Lucide.
+Fontes Cormorant Garamond e Manrope servidas pelo próprio site (sem Google Fonts).
+
+## Como rodar
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # gera a pasta out/ (site estático)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Para publicar em um subcaminho (ex.: GitHub Pages em `/vialume`):
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+NEXT_PUBLIC_BASE_PATH=/vialume NEXT_PUBLIC_SITE_URL=https://devalexandredias.github.io/vialume npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Onde editar o conteúdo
 
-## Learn More
+- **`src/content/site.ts`** — todos os textos, dados da clínica, tratamentos, FAQ, jornada e horários.
+  - `horarios: null` → os horários só aparecem quando forem preenchidos (dados confirmados pela clínica).
+  - `MODO_DEMONSTRACAO = true` → exibe os avisos de "imagem demonstrativa" e "texto demonstrativo". Mude para `false` quando o conteúdo oficial estiver aprovado.
+- **`src/content/imagens.ts`** — fotografias. Hoje são imagens **demonstrativas** do Unsplash (licença gratuita, créditos no rodapé). Para usar fotos oficiais, coloque os arquivos em `public/fotos/` e troque `src` por `"/fotos/nome.jpg"`.
+- **`src/components/brand/Logo.tsx`** — logotipo conceitual. Substitua pelo logo oficial quando houver.
 
-To learn more about Next.js, take a look at the following resources:
+## Agendamento
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`src/lib/agendamento.ts` monta a mensagem e abre `wa.me/5583991435710`. **É uma solicitação, não uma confirmação**: não há agenda sincronizada.
+Para integrar um calendário ou sistema administrativo no futuro, troque apenas a função `enviarSolicitacao` por uma chamada à API, mantendo o tipo `SolicitacaoAgendamento`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Acessibilidade e desempenho
 
-## Deploy on Vercel
+- Navegação completa por teclado, foco visível, "pular para o conteúdo", menu mobile com foco preso e `Esc`.
+- Todas as animações respeitam `prefers-reduced-motion`; o conteúdo continua acessível a leitores de tela durante as animações.
+- A escultura 3D só carrega no navegador, pausa fora da tela e vira uma versão 2D em celulares modestos.
+- Google Maps só é carregado quando a pessoa clica (sem cookies de terceiros antes disso).
+- SEO local: metadados por página, dados estruturados `BeautySalon`, `sitemap.xml` e `robots.txt`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Informações que dependem da ViaLume
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Não foram inventados: preços, horários, tecnologias ou equipamentos, certificações, profissionais, anos de experiência, avaliações de clientes nem resultados. Textos sobre tratamentos são gerais e marcados como demonstrativos até a validação da clínica.
