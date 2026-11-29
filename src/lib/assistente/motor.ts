@@ -225,6 +225,8 @@ const acaoTratamento = (t: Tratamento): Acao => ({
   tipo: "interno",
 });
 const sobreTratamento = (t?: Tratamento) => (t ? ` sobre ${t.nome.toLowerCase()}` : "");
+const deTratamento = (t?: Tratamento) => (t ? ` de ${t.nome.toLowerCase()}` : "");
+const paraTratamento = (t?: Tratamento) => (t ? ` para ${t.nome.toLowerCase()}` : "");
 
 function responderTopico(t: Tratamento): Resposta {
   return {
@@ -254,10 +256,10 @@ function responderAspecto(aspecto: string, t: Tratamento | undefined, texto: str
         intencao: "preco",
         tratamento: t?.id,
         texto: [
-          `Os valores${sobreTratamento(t)} dependem da avaliação: região, número de sessões e o plano indicado para você.`,
+          `Os valores${deTratamento(t)} dependem da avaliação: região, número de sessões e o plano indicado para você.`,
           "A equipe informa valores e formas de pagamento pelo WhatsApp, sem compromisso.",
         ],
-        acoes: [acaoWhats(`Olá, ViaLume! Gostaria de saber valores${sobreTratamento(t)}.`, "Pedir valores no WhatsApp")],
+        acoes: [acaoWhats(`Olá, ViaLume! Gostaria de saber os valores${deTratamento(t)}.`, "Pedir valores no WhatsApp")],
         sugestoes: t ? ["Quantas sessões são necessárias?", "Como faço para agendar?"] : ["Quais tratamentos vocês fazem?"],
       };
     case "sessoes":
@@ -280,7 +282,7 @@ function responderAspecto(aspecto: string, t: Tratamento | undefined, texto: str
           "A sensação varia de pessoa para pessoa e de acordo com a região e o procedimento.",
           "No atendimento a equipe explica o que esperar e os cuidados para o seu conforto, antes de começar.",
         ],
-        acoes: [acaoWhats(`Olá, ViaLume! Queria entender como é a sensação durante o procedimento${sobreTratamento(t)}.`)],
+        acoes: [acaoWhats(`Olá, ViaLume! Queria entender como é a sensação durante o procedimento${deTratamento(t)}.`)],
       };
     case "seguranca":
       return {
@@ -320,7 +322,7 @@ function responderAspecto(aspecto: string, t: Tratamento | undefined, texto: str
           "Você pode preencher a solicitação de agendamento no site, com o tratamento, a data e o período de preferência, ou chamar direto no WhatsApp.",
           "É uma solicitação: a equipe confirma data e horário com você pelo WhatsApp.",
         ],
-        acoes: [acaoAgendar(t), acaoWhats(`Olá, ViaLume! Gostaria de agendar um atendimento${sobreTratamento(t) ? ` para ${t!.nome.toLowerCase()}` : ""}.`, "Agendar pelo WhatsApp")],
+        acoes: [acaoAgendar(t), acaoWhats(`Olá, ViaLume! Gostaria de agendar um atendimento${paraTratamento(t)}.`, "Agendar pelo WhatsApp")],
       };
     case "horario":
       return {
@@ -365,7 +367,7 @@ function responderAspecto(aspecto: string, t: Tratamento | undefined, texto: str
           "Cada indicação é feita depois de uma avaliação individual, que considera quem você é, sua pele e seu histórico.",
           "Pergunte à equipe sobre o atendimento para o seu caso.",
         ],
-        acoes: [acaoWhats(`Olá, ViaLume! Gostaria de saber se vocês atendem o meu caso${sobreTratamento(t)}.`)],
+        acoes: [acaoWhats(`Olá, ViaLume! Gostaria de saber se vocês atendem o meu caso${paraTratamento(t)}.`)],
       };
     case "sobre":
       return {
