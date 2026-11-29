@@ -9,7 +9,7 @@ Conceito visual **"Light Touch"**: a luz que percorre a pele, revela texturas e 
 | Rota | Conteúdo |
 |------|----------|
 | `/` | Hero com escultura 3D, introdução, tratamentos, experiência, jornada, FAQ, localização e chamada final |
-| `/tratamentos/` | Seletor visual de tratamentos + página editorial de cada cuidado |
+| `/tratamentos/` | Seletor visual dos 3 tratamentos (depilação a laser, manchas e clareamento, harmonização de glúteos) + página editorial de cada cuidado |
 | `/essencia/` | Narrativa institucional (sem inventar história, equipe ou credenciais) |
 | `/agendamento/` | Solicitação de agendamento que gera a mensagem para o WhatsApp |
 | `/contato/` | Endereço, rota no Google Maps, WhatsApp e mapa sob demanda |

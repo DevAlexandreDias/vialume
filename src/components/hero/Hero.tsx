@@ -58,7 +58,7 @@ export function Hero() {
         {/* COLUNA EDITORIAL */}
         <div className="relative z-10 lg:col-span-7 lg:pt-10 xl:pt-16">
           <p className="intro-subir rotulo mb-8 md:mb-10" style={{ "--atraso": "0.3s" } as CSSProperties}>
-            Depilação a laser · Manchas e clareamento
+            Depilação a laser · Clareamento · Harmonização de glúteos
           </p>
           <h1
             id="titulo-hero"

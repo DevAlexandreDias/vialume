@@ -33,8 +33,9 @@ export function Introducao() {
 
         <div className="flex flex-col justify-end gap-8 lg:col-span-4 lg:col-start-9 lg:row-start-2 lg:pb-4">
           <p className="text-lead" data-revelar>
-            Na ViaLume, cada atendimento começa por ouvir você. Depilação a laser e cuidados com
-            manchas são indicados com calma, depois de uma avaliação, no seu ritmo.
+            Na ViaLume, cada atendimento começa por ouvir você. Depilação a laser, cuidados com
+            manchas e harmonização de glúteos são indicados com calma, depois de uma avaliação, no
+            seu ritmo.
           </p>
           <ul className="divide-y divide-tinta/12 border-y border-tinta/12 text-[0.9375rem]" data-revelar>
             {[

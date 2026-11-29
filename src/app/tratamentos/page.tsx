@@ -8,7 +8,7 @@ import { tratamentos } from "@/content/site";
 export const metadata: Metadata = {
   title: "Tratamentos",
   description:
-    "Depilação a laser e tratamento de manchas e clareamento em Tambaú, João Pessoa. Conheça cada cuidado e solicite uma avaliação na ViaLume.",
+    "Depilação a laser, tratamento de manchas e clareamento e harmonização de glúteos em Tambaú, João Pessoa. Conheça cada cuidado e solicite uma avaliação na ViaLume.",
   alternates: { canonical: "tratamentos/" },
 };
 
@@ -22,7 +22,7 @@ export default function PaginaTratamentos() {
             Cuidados pensados <em className="italico">para a sua pele.</em>
           </>
         }
-        texto="Depilação a laser e tratamento de manchas, sempre a partir de uma avaliação individual. Escolha um cuidado para conhecer melhor."
+        texto="Depilação a laser, tratamento de manchas e harmonização de glúteos, sempre a partir de uma avaliação individual. Escolha um cuidado para conhecer melhor."
       />
       <SeletorTratamentos />
       {tratamentos.map((t, i) => (

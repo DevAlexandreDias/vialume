@@ -11,15 +11,17 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://devalexandredias.g
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL.endsWith("/") ? SITE_URL : `${SITE_URL}/`),
   title: {
-    default: "ViaLume · Depilação a laser e tratamento de manchas em João Pessoa",
+    default: "ViaLume · Depilação a laser, manchas e harmonização de glúteos em João Pessoa",
     template: "%s · ViaLume Depilação e Clareamento",
   },
   description:
-    "Depilação a laser e tratamento de manchas em Tambaú, João Pessoa (PB). Atendimento personalizado e reservado no Shopping Pirâmide. Solicite seu agendamento pelo WhatsApp.",
+    "Depilação a laser, tratamento de manchas e harmonização de glúteos em Tambaú, João Pessoa (PB). Atendimento personalizado e reservado no Shopping Pirâmide. Solicite seu agendamento pelo WhatsApp.",
   keywords: [
     "depilação a laser João Pessoa",
     "tratamento de manchas João Pessoa",
     "clareamento de manchas",
+    "harmonização de glúteos João Pessoa",
+    "harmonização glútea",
     "estética Tambaú",
     "Shopping Pirâmide",
     "ViaLume",
@@ -31,7 +33,7 @@ export const metadata: Metadata = {
     siteName: empresa.nomeCompleto,
     title: "ViaLume · Sua pele, no seu tempo.",
     description:
-      "Depilação a laser e tratamento de manchas em Tambaú, João Pessoa. Atendimento personalizado e reservado.",
+      "Depilação a laser, tratamento de manchas e harmonização de glúteos em Tambaú, João Pessoa. Atendimento personalizado e reservado.",
   },
   robots: { index: true, follow: true },
   formatDetection: { telephone: false },
@@ -47,7 +49,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "BeautySalon",
   name: empresa.nomeCompleto,
-  description: "Depilação a laser e tratamento de manchas em João Pessoa (PB).",
+  description: "Depilação a laser, tratamento de manchas e harmonização de glúteos em João Pessoa (PB).",
   url: SITE_URL,
   telephone: "+55 83 99143-5710",
   address: {

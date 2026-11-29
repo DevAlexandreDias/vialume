@@ -38,7 +38,7 @@ export function VitrineTratamentos() {
               Tratamentos
             </p>
             <h2 id="titulo-vitrine" className="font-display text-display-lg font-light" data-titulo>
-              Dois cuidados, <em className="italico">a mesma delicadeza.</em>
+              Três cuidados, <em className="italico">a mesma delicadeza.</em>
             </h2>
           </div>
           <p className="texto-suave self-end lg:col-span-4 lg:col-start-9" data-revelar>

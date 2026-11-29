@@ -15,7 +15,7 @@ export const MODO_DEMONSTRACAO = true; // mostra os avisos de "conteúdo demonst
 export const empresa = {
   nome: "ViaLume",
   nomeCompleto: "ViaLume Depilação e Clareamento",
-  segmento: "Depilação a laser e tratamento de manchas",
+  segmento: "Depilação a laser, tratamento de manchas e harmonização de glúteos",
   whatsapp: "5583991435710",
   whatsappExibicao: "(83) 99143-5710",
   endereco: {
@@ -50,7 +50,7 @@ export const navegacao = [
   { href: "/contato/", rotulo: "Contato" },
 ] as const;
 
-export type TratamentoId = "depilacao-laser" | "manchas-clareamento";
+export type TratamentoId = "depilacao-laser" | "manchas-clareamento" | "harmonizacao-gluteos";
 
 export type Tratamento = {
   id: TratamentoId;
@@ -140,6 +140,43 @@ export const tratamentos: Tratamento[] = [
     tom: "#EBDDD3",
     mensagemWhatsapp:
       "Olá, ViaLume! Conheci os serviços pelo site e gostaria de saber mais sobre tratamento de manchas e clareamento. Poderiam me orientar sobre o atendimento?",
+    demonstrativo: true,
+  },
+  {
+    id: "harmonizacao-gluteos",
+    nome: "Harmonização de glúteos",
+    nomeCurto: "Harmonização de glúteos",
+    chamada: "Contornos valorizados, com naturalidade.",
+    descricao:
+      "Procedimento estético voltado ao contorno da região dos glúteos, que pode trabalhar volume, projeção e firmeza em harmonia com as proporções do seu corpo. A técnica e os produtos são definidos somente após avaliação profissional.",
+    objetivo:
+      "Valorizar o contorno dos glúteos de forma equilibrada e natural, respeitando as características do seu corpo e as suas expectativas.",
+    informacoes: [
+      "A técnica, os produtos e o número de sessões são definidos pela clínica após a avaliação.",
+      "Histórico de saúde, proporções do corpo e expectativas são considerados na indicação.",
+      "Benefícios, riscos, cuidados antes e depois e tempo de recuperação são explicados no atendimento.",
+    ],
+    faq: [
+      {
+        pergunta: "Como saber se a harmonização de glúteos é indicada para mim?",
+        resposta:
+          "Somente com avaliação profissional. Nela, a equipe conversa sobre o que você deseja, avalia sua saúde e explica se o procedimento é adequado para o seu caso.",
+      },
+      {
+        pergunta: "O resultado aparece logo depois?",
+        resposta:
+          "Depende da técnica indicada: algumas mostram mudanças mais rápidas, outras evoluem ao longo das semanas. A equipe explica o que esperar de forma realista.",
+      },
+      {
+        pergunta: "Preciso de cuidados depois do procedimento?",
+        resposta:
+          "Sim. As orientações variam conforme a técnica e são passadas no atendimento, com acompanhamento da equipe durante a recuperação.",
+      },
+    ],
+    foto: "contorno",
+    tom: "#E8D8CC",
+    mensagemWhatsapp:
+      "Olá, ViaLume! Conheci os serviços pelo site e gostaria de saber mais sobre harmonização de glúteos. Poderiam me orientar sobre o atendimento?",
     demonstrativo: true,
   },
 ];

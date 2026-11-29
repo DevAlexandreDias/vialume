@@ -91,6 +91,16 @@ export const fotos = {
     link: "https://unsplash.com/photos/AuYlpcx8piI",
     demonstrativa: true,
   },
+  contorno: {
+    src: u("photo-1652181821085-7f1d4904eb9f"),
+    alt: "Silhueta de mulher de costas, em body preto, com luz suave e fundo bege",
+    largura: 4000,
+    altura: 6000,
+    foco: "50% 62%",
+    credito: "Yuliia Tretynychenko",
+    link: "https://unsplash.com/photos/SEoXViX9bLA",
+    demonstrativa: true,
+  },
   tecido: {
     src: u("photo-1756068785746-8aa1a82d2d1d"),
     alt: "Dobras suaves de tecido claro",
