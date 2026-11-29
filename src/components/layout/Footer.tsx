@@ -8,7 +8,7 @@ import { linkWhatsapp } from "@/lib/whatsapp";
 export function Footer() {
   const ano = new Date().getFullYear();
   return (
-    <footer className="tema-noite relative overflow-hidden pb-28 lg:pb-0" data-fundo="noite">
+    <footer className="tema-noite relative overflow-hidden pb-28 lg:pb-24" data-fundo="noite">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -left-40 top-10 h-[30rem] w-[30rem] rounded-full bg-champagne/10 blur-3xl"

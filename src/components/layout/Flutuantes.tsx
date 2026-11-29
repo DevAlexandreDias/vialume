@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ArrowUp } from "lucide-react";
 import { IconeWhatsapp } from "@/components/ui/Botao";
+import { Assistente } from "@/components/assistente/Assistente";
 import { linkWhatsapp } from "@/lib/whatsapp";
 
 /** Barra discreta de agendamento no celular + botão de voltar ao topo. */
@@ -74,12 +75,14 @@ export function Flutuantes() {
         onClick={subir}
         aria-label="Voltar ao topo"
         tabIndex={visivel ? 0 : -1}
-        className={`fixed bottom-6 right-6 z-40 hidden h-12 w-12 items-center justify-center rounded-full border border-tinta/15 bg-marfim/90 text-tinta shadow-[0_10px_30px_-14px_rgb(46_35_32/0.5)] backdrop-blur transition-all duration-700 ease-[var(--ease-luz)] hover:-translate-y-1 hover:border-tinta/40 lg:flex ${
+        className={`fixed bottom-24 right-6 z-40 hidden h-12 w-12 items-center justify-center rounded-full border border-tinta/15 bg-marfim/90 text-tinta shadow-[0_10px_30px_-14px_rgb(46_35_32/0.5)] backdrop-blur transition-all duration-700 ease-[var(--ease-luz)] hover:-translate-y-1 hover:border-tinta/40 lg:flex ${
           visivel && !rodapeVisivel ? "opacity-100" : "pointer-events-none translate-y-4 opacity-0"
         }`}
       >
         <ArrowUp className="h-4 w-4" aria-hidden="true" />
       </button>
+
+      <Assistente elevado={mostrarBarra} />
     </>
   );
 }

@@ -46,6 +46,14 @@ NEXT_PUBLIC_BASE_PATH=/vialume NEXT_PUBLIC_SITE_URL=https://devalexandredias.git
 `src/lib/agendamento.ts` monta a mensagem e abre `wa.me/5583991435710`. **É uma solicitação, não uma confirmação**: não há agenda sincronizada.
 Para integrar um calendário ou sistema administrativo no futuro, troque apenas a função `enviarSolicitacao` por uma chamada à API, mantendo o tipo `SolicitacaoAgendamento`.
 
+## Assistente virtual "Lume" (demonstrativo)
+
+Chat no canto inferior direito de todas as páginas. Responde no próprio navegador, sem IA paga e sem enviar dados, **apenas com o conteúdo de `src/content/site.ts`**: tratamentos, preço (sempre "depende de avaliação"), sessões, saúde (sempre encaminha para avaliação), agendamento, horário, endereço e contato, com atalhos para o WhatsApp e para as páginas do site.
+
+- Motor: `src/lib/assistente/motor.ts` · Interface: `src/components/assistente/Assistente.tsx`
+- Testes com frases reais: `npm test`
+- Como evoluir para um modelo de IA com segurança: `docs/assistente-ia.md`
+
 ## Acessibilidade e desempenho
 
 - Navegação completa por teclado, foco visível, "pular para o conteúdo", menu mobile com foco preso e `Esc`.

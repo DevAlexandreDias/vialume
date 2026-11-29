@@ -462,6 +462,13 @@
     clip-path: inset(0% 0% 0% 0%);
   }
 }
+@keyframes chat-entrar {
+  from {
+    opacity: 0;
+    translate: 0 16px;
+    scale: 0.96;
+  }
+}
 @keyframes descer {
   0% {
     transform: translateY(-100%);
