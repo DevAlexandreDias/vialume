@@ -114,7 +114,7 @@ export function Hero() {
               />
             </div>
             <p
-              className="intro-subir mt-5 flex items-center justify-between gap-4 text-xs text-tinta-suave"
+              className="intro-subir relative z-20 mt-5 flex items-center justify-between gap-4 text-xs text-tinta-suave"
               style={{ "--atraso": "1.15s" } as CSSProperties}
             >
               <span>A luz percorre, revela e cuida.</span>
